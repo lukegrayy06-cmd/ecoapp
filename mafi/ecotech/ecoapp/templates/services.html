@@ -1,0 +1,117 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Our Services - Ecotech</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.css' %}">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4f4f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2575fc, #6a11cb);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .services-section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 30px;
+        }
+
+        .services-section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #2575fc;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .service-card img {
+            width: 80px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 10px;
+            color: #2575fc;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Services</h1>
+        <p>Innovative solutions for a sustainable future</p>
+    </header>
+
+    <section class="services-section">
+        <h2>What We Offer</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <img src="{% static 'images/one.png' %}" alt="Web Development">
+                <h3>Web Development</h3>
+                <p>Modern, responsive websites built with the latest technologies.</p>
+            </div>
+            <div class="service-card">
+                <img src="{% static 'images/two.png' %}" alt="App Development">
+                <h3>App Development</h3>
+                <p>Custom mobile applications designed for performance and usability.</p>
+            </div>
+            <div class="service-card">
+                <img src="{% static 'images/three.png' %}" alt="UI/UX Design">
+                <h3>UI/UX Design</h3>
+                <p>Beautiful, user-friendly designs that enhance digital experiences.</p>
+            </div>
+            <div class="service-card">
+                <img src="{% static 'images/four.png' %}" alt="Eco Solutions">
+                <h3>Eco Solutions</h3>
+                <p>Technology-driven initiatives to promote sustainability and efficiency.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Ecotech | Designed with Grayy ❤️</p>
+    </footer>
+
+    <script src="{% static 'bootstrap/js/bootstrap.js' %}"></script>
+</body>
+</html>
